@@ -23,6 +23,8 @@
             studentGroupsToolStripMenuItem = new ToolStripMenuItem();
             teachersToolStripMenuItem = new ToolStripMenuItem();
             operationsToolStripMenuItem = new ToolStripMenuItem();
+            curriculumEntriesToolStripMenuItem = new ToolStripMenuItem();
+            scheduledLessonsToolStripMenuItem = new ToolStripMenuItem();
             reportsToolStripMenuItem = new ToolStripMenuItem();
             menuStripMain.SuspendLayout();
             SuspendLayout(); 
@@ -47,9 +49,18 @@
             teachersToolStripMenuItem.Size = new Size(180, 22);
             teachersToolStripMenuItem.Text = "Преподаватели";
             teachersToolStripMenuItem.Click += TeachersToolStripMenuItem_Click; 
+            operationsToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { curriculumEntriesToolStripMenuItem, scheduledLessonsToolStripMenuItem });
             operationsToolStripMenuItem.Name = "operationsToolStripMenuItem";
             operationsToolStripMenuItem.Size = new Size(76, 20);
             operationsToolStripMenuItem.Text = "Операции"; 
+            curriculumEntriesToolStripMenuItem.Name = "curriculumEntriesToolStripMenuItem";
+            curriculumEntriesToolStripMenuItem.Size = new Size(180, 22);
+            curriculumEntriesToolStripMenuItem.Text = "Учебный план";
+            curriculumEntriesToolStripMenuItem.Click += CurriculumEntriesToolStripMenuItem_Click; 
+            scheduledLessonsToolStripMenuItem.Name = "scheduledLessonsToolStripMenuItem";
+            scheduledLessonsToolStripMenuItem.Size = new Size(180, 22);
+            scheduledLessonsToolStripMenuItem.Text = "Расписание";
+            scheduledLessonsToolStripMenuItem.Click += ScheduledLessonsToolStripMenuItem_Click; 
             reportsToolStripMenuItem.Name = "reportsToolStripMenuItem";
             reportsToolStripMenuItem.Size = new Size(60, 20);
             reportsToolStripMenuItem.Text = "Отчеты"; 
@@ -75,6 +86,8 @@
         private ToolStripMenuItem studentGroupsToolStripMenuItem;
         private ToolStripMenuItem teachersToolStripMenuItem;
         private ToolStripMenuItem operationsToolStripMenuItem;
+        private ToolStripMenuItem curriculumEntriesToolStripMenuItem;
+        private ToolStripMenuItem scheduledLessonsToolStripMenuItem;
         private ToolStripMenuItem reportsToolStripMenuItem;
     }
 }

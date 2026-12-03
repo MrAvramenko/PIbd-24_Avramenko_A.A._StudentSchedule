@@ -18,6 +18,10 @@ public partial class MainForm : Form
 
     private void TeachersToolStripMenuItem_Click(object? sender, EventArgs e) => OpenForm<TeachersForm>();
 
+    private void CurriculumEntriesToolStripMenuItem_Click(object? sender, EventArgs e) => OpenForm<CurriculumEntriesForm>();
+
+    private void ScheduledLessonsToolStripMenuItem_Click(object? sender, EventArgs e) => OpenForm<ScheduledLessonsForm>();
+
     private void OpenForm<T>() where T : Form
     {
         try
