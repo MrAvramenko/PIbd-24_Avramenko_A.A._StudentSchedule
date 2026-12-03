@@ -2,33 +2,21 @@
 
 namespace StudentSchedule.Forms;
 
-public class MainForm : Form
+public partial class MainForm : Form
 {
     private readonly IUnityContainer _container;
 
     public MainForm(IUnityContainer container)
     {
+        InitializeComponent();
         _container = container ?? throw new ArgumentNullException(nameof(container));
-
-        Text = "Составление расписания";
-        StartPosition = FormStartPosition.CenterScreen;
-        Size = new Size(900, 600);
-
-        var menuStrip = new MenuStrip { Name = "menuStripMain" };
-        var directoriesItem = new ToolStripMenuItem("Справочники") { Name = "directoriesToolStripMenuItem" };
-        var operationsItem = new ToolStripMenuItem("Операции") { Name = "operationsToolStripMenuItem" };
-        var reportsItem = new ToolStripMenuItem("Отчеты") { Name = "reportsToolStripMenuItem" };
-
-        var classroomsItem = new ToolStripMenuItem("Аудитории") { Name = "classroomsToolStripMenuItem" };
-        classroomsItem.Click += (_, _) => OpenForm<ClassroomsForm>();
-        directoriesItem.DropDownItems.Add(classroomsItem);
-
-        menuStrip.Items.Add(directoriesItem);
-        menuStrip.Items.Add(operationsItem);
-        menuStrip.Items.Add(reportsItem);
-        MainMenuStrip = menuStrip;
-        Controls.Add(menuStrip);
     }
+
+    private void ClassroomsToolStripMenuItem_Click(object? sender, EventArgs e) => OpenForm<ClassroomsForm>();
+
+    private void StudentGroupsToolStripMenuItem_Click(object? sender, EventArgs e) => OpenForm<StudentGroupsForm>();
+
+    private void TeachersToolStripMenuItem_Click(object? sender, EventArgs e) => OpenForm<TeachersForm>();
 
     private void OpenForm<T>() where T : Form
     {
