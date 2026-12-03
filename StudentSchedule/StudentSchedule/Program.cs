@@ -1,18 +1,30 @@
-namespace StudentSchedule
+using StudentSchedule.Implementations;
+using StudentSchedule.Repositories;
+using Unity;
+using Unity.Lifetime;
+
+namespace StudentSchedule;
+
+internal static class Program
 {
-    internal static class Program
+    [STAThread]
+    private static void Main()
     {
-        /// <summary>
-        ///  The main entry point for the application.
-        /// </summary>
-        [STAThread]
-        static void Main()
-        {
-            // To customize application configuration such as set high DPI settings or default font,
-            // see https://aka.ms/applicationconfiguration.
-            ApplicationConfiguration.Initialize();
-            Application.Run(new Form1());
-        }
+        ApplicationConfiguration.Initialize();
+        using var container = CreateContainer();
+    }
+
+    private static IUnityContainer CreateContainer()
+    {
+        var container = new UnityContainer();
+
+        container.RegisterType<IClassroomRepository, ClassroomRepository>(new TransientLifetimeManager());
+        container.RegisterType<IStudentGroupRepository, StudentGroupRepository>(new TransientLifetimeManager());
+        container.RegisterType<ITeacherRepository, TeacherRepository>(new TransientLifetimeManager());
+        container.RegisterType<ICurriculumEntryRepository, CurriculumEntryRepository>(new TransientLifetimeManager());
+        container.RegisterType<ITeachingAssignmentRepository, TeachingAssignmentRepository>(new TransientLifetimeManager());
+        container.RegisterType<IScheduledLessonRepository, ScheduledLessonRepository>(new TransientLifetimeManager());
+
+        return container;
     }
 }
-/// Для коммита первой лабораторной работы
