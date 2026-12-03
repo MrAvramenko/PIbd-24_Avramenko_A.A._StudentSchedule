@@ -22,6 +22,8 @@ public partial class MainForm : Form
 
     private void ScheduledLessonsToolStripMenuItem_Click(object? sender, EventArgs e) => OpenForm<ScheduledLessonsForm>();
 
+    private void TeachingAssignmentsToolStripMenuItem_Click(object? sender, EventArgs e) => OpenForm<TeachingAssignmentsForm>();
+
     private void OpenForm<T>() where T : Form
     {
         try

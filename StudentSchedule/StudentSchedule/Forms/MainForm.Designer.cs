@@ -24,6 +24,7 @@
             teachersToolStripMenuItem = new ToolStripMenuItem();
             operationsToolStripMenuItem = new ToolStripMenuItem();
             curriculumEntriesToolStripMenuItem = new ToolStripMenuItem();
+            teachingAssignmentsToolStripMenuItem = new ToolStripMenuItem();
             scheduledLessonsToolStripMenuItem = new ToolStripMenuItem();
             reportsToolStripMenuItem = new ToolStripMenuItem();
             menuStripMain.SuspendLayout();
@@ -49,7 +50,7 @@
             teachersToolStripMenuItem.Size = new Size(180, 22);
             teachersToolStripMenuItem.Text = "Преподаватели";
             teachersToolStripMenuItem.Click += TeachersToolStripMenuItem_Click; 
-            operationsToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { curriculumEntriesToolStripMenuItem, scheduledLessonsToolStripMenuItem });
+            operationsToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { curriculumEntriesToolStripMenuItem, teachingAssignmentsToolStripMenuItem, scheduledLessonsToolStripMenuItem });
             operationsToolStripMenuItem.Name = "operationsToolStripMenuItem";
             operationsToolStripMenuItem.Size = new Size(76, 20);
             operationsToolStripMenuItem.Text = "Операции"; 
@@ -57,6 +58,10 @@
             curriculumEntriesToolStripMenuItem.Size = new Size(180, 22);
             curriculumEntriesToolStripMenuItem.Text = "Учебный план";
             curriculumEntriesToolStripMenuItem.Click += CurriculumEntriesToolStripMenuItem_Click; 
+            teachingAssignmentsToolStripMenuItem.Name = "teachingAssignmentsToolStripMenuItem";
+            teachingAssignmentsToolStripMenuItem.Size = new Size(180, 22);
+            teachingAssignmentsToolStripMenuItem.Text = "Назначение дисциплин";
+            teachingAssignmentsToolStripMenuItem.Click += TeachingAssignmentsToolStripMenuItem_Click; 
             scheduledLessonsToolStripMenuItem.Name = "scheduledLessonsToolStripMenuItem";
             scheduledLessonsToolStripMenuItem.Size = new Size(180, 22);
             scheduledLessonsToolStripMenuItem.Text = "Расписание";
@@ -87,6 +92,7 @@
         private ToolStripMenuItem teachersToolStripMenuItem;
         private ToolStripMenuItem operationsToolStripMenuItem;
         private ToolStripMenuItem curriculumEntriesToolStripMenuItem;
+        private ToolStripMenuItem teachingAssignmentsToolStripMenuItem;
         private ToolStripMenuItem scheduledLessonsToolStripMenuItem;
         private ToolStripMenuItem reportsToolStripMenuItem;
     }
