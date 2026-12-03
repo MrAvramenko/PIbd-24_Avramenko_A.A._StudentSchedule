@@ -1,5 +1,6 @@
 using StudentSchedule.Implementations;
 using StudentSchedule.Repositories;
+using StudentSchedule.Forms;
 using Unity;
 using Unity.Lifetime;
 
@@ -12,6 +13,7 @@ internal static class Program
     {
         ApplicationConfiguration.Initialize();
         using var container = CreateContainer();
+        Application.Run(container.Resolve<MainForm>());
     }
 
     private static IUnityContainer CreateContainer()
