@@ -26,6 +26,7 @@ internal static class Program
         container.RegisterType<ICurriculumEntryRepository, CurriculumEntryRepository>(new TransientLifetimeManager());
         container.RegisterType<ITeachingAssignmentRepository, TeachingAssignmentRepository>(new TransientLifetimeManager());
         container.RegisterType<IScheduledLessonRepository, ScheduledLessonRepository>(new TransientLifetimeManager());
+        container.RegisterType<ITeachingAssignmentItemRepository, TeachingAssignmentItemRepository>(new TransientLifetimeManager());
 
         return container;
     }

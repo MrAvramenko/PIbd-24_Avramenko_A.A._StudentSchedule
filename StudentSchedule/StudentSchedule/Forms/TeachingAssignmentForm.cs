@@ -21,9 +21,9 @@ public partial class TeachingAssignmentForm : Form
         comboBoxTeacher.DataSource = (teacherRepository ?? throw new ArgumentNullException(nameof(teacherRepository))).ReadTeachers().ToList();
         comboBoxTeacher.SelectedIndex = -1;
 
-        columnCurriculumEntry.DisplayMember = "FullName";
+        columnCurriculumEntry.DisplayMember = "Name";
         columnCurriculumEntry.ValueMember = "Id";
-        columnCurriculumEntry.DataSource = (curriculumEntryRepository ?? throw new ArgumentNullException(nameof(curriculumEntryRepository))).ReadCurriculumEntries().ToList();
+        columnCurriculumEntry.DataSource = (curriculumEntryRepository ?? throw new ArgumentNullException(nameof(curriculumEntryRepository))).ReadCurriculumEntries().Select(x => new { x.Id, Name = x.FullName }).ToList();
     }
 
     private void ButtonSave_Click(object? sender, EventArgs e)
