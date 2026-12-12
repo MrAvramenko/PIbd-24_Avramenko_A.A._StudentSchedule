@@ -32,6 +32,8 @@ public class CurriculumEntry
     [NotMapped]
     public string FullName => $"{Course} курс — {DisciplineName}";
 
+    public override string ToString() => FullName;
+
     public static CurriculumEntry CreateOperation(int id, int course, string disciplineName, int lectureCount, int laboratoryCount)
     {
         return new CurriculumEntry
