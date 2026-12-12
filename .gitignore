@@ -432,3 +432,4 @@ FodyWeavers.xsd
 **/[Oo]bj/
 **/[Ll]ogs/
 *.log
+appsettings.Local.json
