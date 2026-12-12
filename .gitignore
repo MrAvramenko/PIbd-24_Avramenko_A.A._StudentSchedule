@@ -426,3 +426,10 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+
+# Excluding files according to the prescrpition of the second laboratory work
+**/[Bb]in/
+**/[Oo]bj/
+**/[Ll]ogs/
+*.log
+appsettings.Local.json
