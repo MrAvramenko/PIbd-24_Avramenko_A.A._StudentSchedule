@@ -48,6 +48,18 @@ public partial class MainForm : Form
         }
     }
 
+    private void LessonChartReportToolStripMenuItem_Click(object sender, EventArgs e)
+    {
+        try
+        {
+            _container.Resolve<FormLessonChartReport>().ShowDialog();
+        }
+        catch (Exception ex)
+        {
+            MessageBox.Show(ex.Message, "Ошибка", MessageBoxButtons.OK, MessageBoxIcon.Error);
+        }
+    }
+
     private void OpenForm<T>() where T : Form
     {
         try

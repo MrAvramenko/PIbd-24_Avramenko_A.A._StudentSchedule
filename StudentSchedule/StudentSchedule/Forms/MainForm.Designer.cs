@@ -29,6 +29,7 @@
             reportsToolStripMenuItem = new ToolStripMenuItem();
             directoryReportToolStripMenuItem = new ToolStripMenuItem();
             teacherReportToolStripMenuItem = new ToolStripMenuItem();
+            lessonChartReportToolStripMenuItem = new ToolStripMenuItem();
             menuStripMain.SuspendLayout();
             SuspendLayout();
             // 
@@ -98,7 +99,7 @@
             // 
             // reportsToolStripMenuItem
             // 
-            reportsToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { directoryReportToolStripMenuItem, teacherReportToolStripMenuItem });
+            reportsToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { directoryReportToolStripMenuItem, teacherReportToolStripMenuItem, lessonChartReportToolStripMenuItem });
             reportsToolStripMenuItem.Name = "reportsToolStripMenuItem";
             reportsToolStripMenuItem.Size = new Size(60, 20);
             reportsToolStripMenuItem.Text = "Отчеты";
@@ -116,6 +117,13 @@
             teacherReportToolStripMenuItem.Size = new Size(254, 22);
             teacherReportToolStripMenuItem.Text = "Операции преподавателя в Excel";
             teacherReportToolStripMenuItem.Click += TeacherReportToolStripMenuItem_Click;
+            // 
+            // lessonChartReportToolStripMenuItem
+            // 
+            lessonChartReportToolStripMenuItem.Name = "lessonChartReportToolStripMenuItem";
+            lessonChartReportToolStripMenuItem.Size = new Size(254, 22);
+            lessonChartReportToolStripMenuItem.Text = "Диаграмма занятий в PDF";
+            lessonChartReportToolStripMenuItem.Click += LessonChartReportToolStripMenuItem_Click;
             // 
             // MainForm
             // 
@@ -147,5 +155,6 @@
         private ToolStripMenuItem reportsToolStripMenuItem;
         private ToolStripMenuItem directoryReportToolStripMenuItem;
         private ToolStripMenuItem teacherReportToolStripMenuItem;
+        private ToolStripMenuItem lessonChartReportToolStripMenuItem;
     }
 }
