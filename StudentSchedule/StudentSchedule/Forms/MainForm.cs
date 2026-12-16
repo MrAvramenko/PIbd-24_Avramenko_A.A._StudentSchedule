@@ -24,6 +24,18 @@ public partial class MainForm : Form
 
     private void TeachingAssignmentsToolStripMenuItem_Click(object? sender, EventArgs e) => OpenForm<TeachingAssignmentsForm>();
 
+    private void DirectoryReportToolStripMenuItem_Click(object sender, EventArgs e)
+    {
+        try
+        {
+            _container.Resolve<FormDirectoryReport>().ShowDialog();
+        }
+        catch (Exception ex)
+        {
+            MessageBox.Show(ex.Message, "Ошибка", MessageBoxButtons.OK, MessageBoxIcon.Error);
+        }
+    }
+
     private void OpenForm<T>() where T : Form
     {
         try

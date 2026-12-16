@@ -27,48 +27,90 @@
             teachingAssignmentsToolStripMenuItem = new ToolStripMenuItem();
             scheduledLessonsToolStripMenuItem = new ToolStripMenuItem();
             reportsToolStripMenuItem = new ToolStripMenuItem();
+            directoryReportToolStripMenuItem = new ToolStripMenuItem();
             menuStripMain.SuspendLayout();
-            SuspendLayout(); 
+            SuspendLayout();
+            // 
+            // menuStripMain
+            // 
             menuStripMain.Items.AddRange(new ToolStripItem[] { directoriesToolStripMenuItem, operationsToolStripMenuItem, reportsToolStripMenuItem });
             menuStripMain.Location = new Point(0, 0);
             menuStripMain.Name = "menuStripMain";
             menuStripMain.Size = new Size(884, 24);
-            menuStripMain.TabIndex = 0; 
+            menuStripMain.TabIndex = 0;
+            // 
+            // directoriesToolStripMenuItem
+            // 
             directoriesToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { classroomsToolStripMenuItem, studentGroupsToolStripMenuItem, teachersToolStripMenuItem });
             directoriesToolStripMenuItem.Name = "directoriesToolStripMenuItem";
             directoriesToolStripMenuItem.Size = new Size(94, 20);
-            directoriesToolStripMenuItem.Text = "Справочники"; 
+            directoriesToolStripMenuItem.Text = "Справочники";
+            // 
+            // classroomsToolStripMenuItem
+            // 
             classroomsToolStripMenuItem.Name = "classroomsToolStripMenuItem";
-            classroomsToolStripMenuItem.Size = new Size(180, 22);
+            classroomsToolStripMenuItem.Size = new Size(173, 22);
             classroomsToolStripMenuItem.Text = "Аудитории";
-            classroomsToolStripMenuItem.Click += ClassroomsToolStripMenuItem_Click; 
+            classroomsToolStripMenuItem.Click += ClassroomsToolStripMenuItem_Click;
+            // 
+            // studentGroupsToolStripMenuItem
+            // 
             studentGroupsToolStripMenuItem.Name = "studentGroupsToolStripMenuItem";
-            studentGroupsToolStripMenuItem.Size = new Size(180, 22);
+            studentGroupsToolStripMenuItem.Size = new Size(173, 22);
             studentGroupsToolStripMenuItem.Text = "Группы студентов";
-            studentGroupsToolStripMenuItem.Click += StudentGroupsToolStripMenuItem_Click; 
+            studentGroupsToolStripMenuItem.Click += StudentGroupsToolStripMenuItem_Click;
+            // 
+            // teachersToolStripMenuItem
+            // 
             teachersToolStripMenuItem.Name = "teachersToolStripMenuItem";
-            teachersToolStripMenuItem.Size = new Size(180, 22);
+            teachersToolStripMenuItem.Size = new Size(173, 22);
             teachersToolStripMenuItem.Text = "Преподаватели";
-            teachersToolStripMenuItem.Click += TeachersToolStripMenuItem_Click; 
+            teachersToolStripMenuItem.Click += TeachersToolStripMenuItem_Click;
+            // 
+            // operationsToolStripMenuItem
+            // 
             operationsToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { curriculumEntriesToolStripMenuItem, teachingAssignmentsToolStripMenuItem, scheduledLessonsToolStripMenuItem });
             operationsToolStripMenuItem.Name = "operationsToolStripMenuItem";
-            operationsToolStripMenuItem.Size = new Size(76, 20);
-            operationsToolStripMenuItem.Text = "Операции"; 
+            operationsToolStripMenuItem.Size = new Size(75, 20);
+            operationsToolStripMenuItem.Text = "Операции";
+            // 
+            // curriculumEntriesToolStripMenuItem
+            // 
             curriculumEntriesToolStripMenuItem.Name = "curriculumEntriesToolStripMenuItem";
-            curriculumEntriesToolStripMenuItem.Size = new Size(180, 22);
+            curriculumEntriesToolStripMenuItem.Size = new Size(204, 22);
             curriculumEntriesToolStripMenuItem.Text = "Учебный план";
-            curriculumEntriesToolStripMenuItem.Click += CurriculumEntriesToolStripMenuItem_Click; 
+            curriculumEntriesToolStripMenuItem.Click += CurriculumEntriesToolStripMenuItem_Click;
+            // 
+            // teachingAssignmentsToolStripMenuItem
+            // 
             teachingAssignmentsToolStripMenuItem.Name = "teachingAssignmentsToolStripMenuItem";
-            teachingAssignmentsToolStripMenuItem.Size = new Size(180, 22);
+            teachingAssignmentsToolStripMenuItem.Size = new Size(204, 22);
             teachingAssignmentsToolStripMenuItem.Text = "Назначение дисциплин";
-            teachingAssignmentsToolStripMenuItem.Click += TeachingAssignmentsToolStripMenuItem_Click; 
+            teachingAssignmentsToolStripMenuItem.Click += TeachingAssignmentsToolStripMenuItem_Click;
+            // 
+            // scheduledLessonsToolStripMenuItem
+            // 
             scheduledLessonsToolStripMenuItem.Name = "scheduledLessonsToolStripMenuItem";
-            scheduledLessonsToolStripMenuItem.Size = new Size(180, 22);
+            scheduledLessonsToolStripMenuItem.Size = new Size(204, 22);
             scheduledLessonsToolStripMenuItem.Text = "Расписание";
-            scheduledLessonsToolStripMenuItem.Click += ScheduledLessonsToolStripMenuItem_Click; 
+            scheduledLessonsToolStripMenuItem.Click += ScheduledLessonsToolStripMenuItem_Click;
+            // 
+            // reportsToolStripMenuItem
+            // 
+            reportsToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { directoryReportToolStripMenuItem });
             reportsToolStripMenuItem.Name = "reportsToolStripMenuItem";
             reportsToolStripMenuItem.Size = new Size(60, 20);
-            reportsToolStripMenuItem.Text = "Отчеты"; 
+            reportsToolStripMenuItem.Text = "Отчеты";
+            // 
+            // directoryReportToolStripMenuItem
+            // 
+            directoryReportToolStripMenuItem.Name = "directoryReportToolStripMenuItem";
+            directoryReportToolStripMenuItem.Size = new Size(190, 22);
+            directoryReportToolStripMenuItem.Text = "Справочники в Word";
+            directoryReportToolStripMenuItem.Click += DirectoryReportToolStripMenuItem_Click;
+            // 
+            // MainForm
+            // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(884, 561);
@@ -95,5 +137,6 @@
         private ToolStripMenuItem teachingAssignmentsToolStripMenuItem;
         private ToolStripMenuItem scheduledLessonsToolStripMenuItem;
         private ToolStripMenuItem reportsToolStripMenuItem;
+        private ToolStripMenuItem directoryReportToolStripMenuItem;
     }
 }
