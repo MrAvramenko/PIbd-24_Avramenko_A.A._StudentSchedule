@@ -28,6 +28,7 @@
             scheduledLessonsToolStripMenuItem = new ToolStripMenuItem();
             reportsToolStripMenuItem = new ToolStripMenuItem();
             directoryReportToolStripMenuItem = new ToolStripMenuItem();
+            teacherReportToolStripMenuItem = new ToolStripMenuItem();
             menuStripMain.SuspendLayout();
             SuspendLayout();
             // 
@@ -97,7 +98,7 @@
             // 
             // reportsToolStripMenuItem
             // 
-            reportsToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { directoryReportToolStripMenuItem });
+            reportsToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { directoryReportToolStripMenuItem, teacherReportToolStripMenuItem });
             reportsToolStripMenuItem.Name = "reportsToolStripMenuItem";
             reportsToolStripMenuItem.Size = new Size(60, 20);
             reportsToolStripMenuItem.Text = "Отчеты";
@@ -105,9 +106,16 @@
             // directoryReportToolStripMenuItem
             // 
             directoryReportToolStripMenuItem.Name = "directoryReportToolStripMenuItem";
-            directoryReportToolStripMenuItem.Size = new Size(190, 22);
+            directoryReportToolStripMenuItem.Size = new Size(254, 22);
             directoryReportToolStripMenuItem.Text = "Справочники в Word";
             directoryReportToolStripMenuItem.Click += DirectoryReportToolStripMenuItem_Click;
+            // 
+            // teacherReportToolStripMenuItem
+            // 
+            teacherReportToolStripMenuItem.Name = "teacherReportToolStripMenuItem";
+            teacherReportToolStripMenuItem.Size = new Size(254, 22);
+            teacherReportToolStripMenuItem.Text = "Операции преподавателя в Excel";
+            teacherReportToolStripMenuItem.Click += TeacherReportToolStripMenuItem_Click;
             // 
             // MainForm
             // 
@@ -138,5 +146,6 @@
         private ToolStripMenuItem scheduledLessonsToolStripMenuItem;
         private ToolStripMenuItem reportsToolStripMenuItem;
         private ToolStripMenuItem directoryReportToolStripMenuItem;
+        private ToolStripMenuItem teacherReportToolStripMenuItem;
     }
 }
